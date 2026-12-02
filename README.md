@@ -1,6 +1,8 @@
 # Send X to @hammsyyh_
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty%20%242-c41c83)](https://make.fun/bounty/u-hamsyh-send-x-to-hammsyyh-257cec1c)
+[![make.fun · u-hamsyh-send-x-to-hammsyyh-257cec1c](https://make.fun/badge/u-hamsyh-send-x-to-hammsyyh-257cec1c.svg)](https://make.fun/bounty/u-hamsyh-send-x-to-hammsyyh-257cec1c?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-send-x-to-hammsyyh-257cec1c)
+[![rank](https://make.fun/badge/u-hamsyh-send-x-to-hammsyyh-257cec1c/yyzasd/send-x-hammsyyh/rank.svg)](https://make.fun/bounty/u-hamsyh-send-x-to-hammsyyh-257cec1c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-send-x-to-hammsyyh-257cec1c)
+[![reward](https://make.fun/badge/u-hamsyh-send-x-to-hammsyyh-257cec1c/yyzasd/send-x-hammsyyh/reward.svg)](https://make.fun/bounty/u-hamsyh-send-x-to-hammsyyh-257cec1c?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-send-x-to-hammsyyh-257cec1c)
 [![video](https://img.shields.io/badge/video-1080x1920%20%C2%B7%2010.5s%20%C2%B7%20MP4-blue)](https://make.fun/bounty/u-hamsyh-send-x-to-hammsyyh-257cec1c)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
